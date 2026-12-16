@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "firebase": {
     "apiKey": "AIzaSyCeqw5tGHTYzc1N7lJEqh7wjafI6lue2jU",
     "authDomain": "app-conexao-783a4.firebaseapp.com",
