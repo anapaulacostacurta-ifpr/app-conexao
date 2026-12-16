@@ -1,0 +1,146 @@
+{
+  "disciplinas": [
+    {
+      "titulo": "Suporte de TI",
+      "descricao": "Atividades gamificadas",
+      "url": "https://anapaulacostacurta-ifpr.github.io/desafio-suporte-ti/"
+    },
+    {
+      "titulo": "Tecnologia Web",
+      "descricao": "Atividades gamificadas",
+      "url": "https://anapaulacostacurta-ifpr.github.io/desafio-html-info1-ifpr/"
+    },
+    {
+      "titulo": "Redes de Computadores",
+      "descricao": "Atividade de sub-redes IPv4",
+      "url": "html/subredes_ipv4/index.html"
+    },
+    {
+      "titulo": "Sistemas Distribuídos",
+      "descricao": "Material a disponibilizar.",
+      "url": ""
+    }
+  ],
+  "materiais": [
+    {
+      "titulo": "Introdução ao CSS",
+      "descricao": "Material de apoio",
+      "url": "html/intro_css/intro_css.html"
+    },
+    {
+      "titulo": "Tabelas HTML",
+      "descricao": "Material de apoio",
+      "url": "html/intro_tabela/intro_tabela.html"
+    },
+    {
+      "titulo": "HTML semântico",
+      "descricao": "Material de apoio",
+      "url": "html/html_semantico/intro_html_semantico.html"
+    },
+    {
+      "titulo": "Bootstrap",
+      "descricao": "Material de apoio",
+      "url": "html/bootstrap/intro_bootstrap.html"
+    },
+    {
+      "titulo": "Emmet",
+      "descricao": "Material de apoio",
+      "url": "html/emmet/emmet.html"
+    },
+    {
+      "titulo": "Organização de arquivos",
+      "descricao": "Material de apoio",
+      "url": "html/organizacao/organizacao.html"
+    },
+    {
+      "titulo": "Layout Santo Graal",
+      "descricao": "Material de apoio",
+      "url": "html/layout_santo_graal/layout-santo-graal.html"
+    },
+    {
+      "titulo": "Casas Techs",
+      "descricao": "Material de apoio",
+      "url": "casas_techs/chapeu_seletor.html"
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "I Ada Lovelace Day 2025",
+      "descricao": "29 a 31 de outubro de 2025 • IFPR – Campus Telêmaco Borba",
+      "url": "eventos/adaLovelaceDay2025.html"
+    },
+    {
+      "titulo": "Festival Ada",
+      "descricao": "Página de divulgação",
+      "url": "eventos/divulgacao_festival_Ada.html"
+    },
+    {
+      "titulo": "Minicurso de JavaScript",
+      "descricao": "Registro anterior • inscrições encerradas.",
+      "url": ""
+    }
+  ],
+  "pesquisa": [
+    {
+      "titulo": "Jogo de tabuleiro híbrido no ensino de Redes",
+      "descricao": "Combinação de elementos físicos e digitais para simular cenários de redes.",
+      "url": ""
+    },
+    {
+      "titulo": "Revisão de escopo",
+      "descricao": "Materiais e ferramentas metodológicas",
+      "url": "revisao_escopo/"
+    }
+  ],
+  "extensao": [
+    {
+      "titulo": "Meninas Digitais IFPR-TB",
+      "descricao": "Incentivo à participação feminina na tecnologia e programação.",
+      "url": ""
+    }
+  ],
+  "publicacoes": [],
+  "orientacoes": [
+    {
+      "titulo": "Glossário HTML em Libras",
+      "autor": "Medllin Vitória Boichiko",
+      "ano": "2026",
+      "descricao": "4º ano do Curso Técnico em Informática para Internet",
+      "url": "https://medllinvitoria-sys.github.io/glossario-libras-ifpr/#tcc"
+    },
+    {
+      "titulo": "Conecta Seguro",
+      "autor": "Livia Piemontez Brum",
+      "ano": "2026",
+      "descricao": "4º ano do Curso Técnico em Informática para Internet",
+      "url": "https://anapaulacostacurta-ifpr.github.io/conecta_seguro/conectaseguro-ifpr.html"
+    }
+  ],
+  "perfil": {
+    "nome": "Ana Paula Costacurta",
+    "instituicao": "IFPR",
+    "campus": "Telêmaco Borba",
+    "area": "Informática e Tecnologia",
+    "bio": "Professora de Redes de Computadores e Programação. Ensino, pesquisa, extensão e inovação educacional.",
+    "foto": "assets/images/foto_anapaulacostacurta.png",
+    "email": "anapaula.costacurta@ifpr.edu.br"
+  },
+  "modulos": [
+    "disciplinas",
+    "materiais",
+    "eventos",
+    "pesquisa",
+    "extensao",
+    "publicacoes",
+    "orientacoes",
+    "agenda"
+  ],
+  "tema": "verde",
+  "agenda": [
+    {
+      "titulo": "Horários — registro histórico 2025.1",
+      "descricao": "Não representa o horário atual.",
+      "url": "html/horario_prof.html"
+    }
+  ]
+}

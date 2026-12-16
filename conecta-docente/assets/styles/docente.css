@@ -1,0 +1,10 @@
+body { --portal-color: #205e32; background: #f4f7f4; color: #24372b; }
+body[data-theme="azul"] { --portal-color: #234d85; }
+body[data-theme="neutro"] { --portal-color: #414b55; }
+.portal-header { background: var(--portal-color); color: white; }
+a, h2 { color: var(--portal-color); }
+.btn-primary { --bs-btn-bg: var(--portal-color); --bs-btn-border-color: var(--portal-color); --bs-btn-hover-bg: #263b30; --bs-btn-hover-border-color: #263b30; }
+.hero { background: #e2efe3; }
+.hero img { width: 150px; height: 150px; object-fit: cover; }
+.record { border-top: 4px solid var(--portal-color); }
+[hidden] { display: none !important; }

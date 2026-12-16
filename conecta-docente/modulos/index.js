@@ -1,0 +1,10 @@
+import disciplinas from "./disciplinas/index.js";
+import pesquisa from "./pesquisa/index.js";
+import extensao from "./extensao/index.js";
+import publicacoes from "./publicacoes/index.js";
+import orientacoes from "./orientacoes/index.js";
+import materiais from "./materiais/index.js";
+import eventos from "./eventos/index.js";
+import agenda from "./agenda/index.js";
+import ferramentas from "./ferramentas/index.js";
+export const modules = [disciplinas, pesquisa, extensao, publicacoes, orientacoes, materiais, eventos, agenda, ferramentas];

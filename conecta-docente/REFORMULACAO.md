@@ -1,0 +1,2 @@
+# Versão 1 — Portal docente
+Substitui index.html e adiciona assets/styles/portal.css e publicacoes/. Os demais arquivos originais foram preservados. A identidade é inspirada no IFPR, não uma aplicação certificada da marca oficial. Horários de 2025.1 identificados como históricos; atendimento atual não confirmado. Publicações iniciam vazias. Páginas internas mantêm estilos próprios. Não foram realizados testes em navegador nem publicação remota.

@@ -1,0 +1,100 @@
+{
+  "disciplinas": [
+    {
+      "titulo": "Suporte de TI",
+      "descricao": "Atividades gamificadas",
+      "url": "https://anapaulacostacurta-ifpr.github.io/desafio-suporte-ti/"
+    },
+    {
+      "titulo": "Tecnologia Web",
+      "descricao": "Atividades gamificadas",
+      "url": "https://anapaulacostacurta-ifpr.github.io/desafio-html-info1-ifpr/"
+    },
+    {
+      "titulo": "Redes de Computadores",
+      "descricao": "Atividade de sub-redes IPv4",
+      "url": "html/subredes_ipv4/index.html"
+    },
+    {
+      "titulo": "Sistemas Distribuídos",
+      "descricao": "Material a disponibilizar.",
+      "url": ""
+    }
+  ],
+  "projetos": [
+    {
+      "titulo": "Jogo de tabuleiro híbrido no ensino de Redes",
+      "descricao": "Combinação de elementos físicos e digitais para simular cenários de redes.",
+      "url": ""
+    },
+    {
+      "titulo": "Meninas Digitais IFPR-TB",
+      "descricao": "Incentivo à participação feminina na tecnologia e programação.",
+      "url": ""
+    },
+    {
+      "titulo": "Revisão de escopo",
+      "descricao": "Materiais e ferramentas metodológicas",
+      "url": "revisao_escopo/"
+    }
+  ],
+  "materiais": [
+    {
+      "titulo": "Introdução ao CSS",
+      "descricao": "Material de apoio",
+      "url": "html/intro_css/intro_css.html"
+    },
+    {
+      "titulo": "Tabelas HTML",
+      "descricao": "Material de apoio",
+      "url": "html/intro_tabela/intro_tabela.html"
+    },
+    {
+      "titulo": "HTML semântico",
+      "descricao": "Material de apoio",
+      "url": "html/html_semantico/intro_html_semantico.html"
+    },
+    {
+      "titulo": "Bootstrap",
+      "descricao": "Material de apoio",
+      "url": "html/bootstrap/intro_bootstrap.html"
+    },
+    {
+      "titulo": "Emmet",
+      "descricao": "Material de apoio",
+      "url": "html/emmet/emmet.html"
+    },
+    {
+      "titulo": "Organização de arquivos",
+      "descricao": "Material de apoio",
+      "url": "html/organizacao/organizacao.html"
+    },
+    {
+      "titulo": "Layout Santo Graal",
+      "descricao": "Material de apoio",
+      "url": "html/layout_santo_graal/layout-santo-graal.html"
+    },
+    {
+      "titulo": "Casas Techs",
+      "descricao": "Material de apoio",
+      "url": "casas_techs/chapeu_seletor.html"
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "I Ada Lovelace Day 2025",
+      "descricao": "29 a 31 de outubro de 2025 • IFPR – Campus Telêmaco Borba",
+      "url": "eventos/adaLovelaceDay2025.html"
+    },
+    {
+      "titulo": "Festival Ada",
+      "descricao": "Página de divulgação",
+      "url": "eventos/divulgacao_festival_Ada.html"
+    },
+    {
+      "titulo": "Minicurso de JavaScript",
+      "descricao": "Registro anterior • inscrições encerradas.",
+      "url": ""
+    }
+  ]
+}
