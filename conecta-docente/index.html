@@ -12,8 +12,8 @@
     <div class="fs-3 fw-bold">Conecta Docente</div>
     <p>Ensino • Pesquisa • Extensão • Inovação</p>
     <p id="institution"></p>
-    <div class="d-flex flex-wrap gap-2">
-      <button class="btn btn-light" id="edit">Gerenciar meu portal</button>
+    <div class="d-flex flex-wrap gap-2"><a class="btn btn-outline-light" href="index.html">Catálogo</a>
+      <button class="btn btn-light" id="edit" hidden>Gerenciar meu portal</button>
       <button class="btn btn-outline-light" id="login">Entrar com Google</button>
       <button class="btn btn-outline-light" id="logout" hidden>Sair</button>
     </div>
@@ -26,7 +26,7 @@
       <div class="d-flex flex-wrap gap-2 mb-3">
         <button class="btn btn-primary" id="profile">Perfil e personalização</button>
         <button class="btn btn-outline-secondary" id="export">Exportar JSON</button>
-        <button class="btn btn-primary" id="publish">Publicar</button>
+        <label class="form-check"><input type="checkbox" id="publicEmail" class="form-check-input"> Divulgar e-mail</label><button class="btn btn-primary" id="publish">Publicar</button>
         <button class="btn btn-outline-danger" id="unpublish">Retirar publicação</button>
       </div>
       <label class="form-label" for="import">Importar backup JSON</label>

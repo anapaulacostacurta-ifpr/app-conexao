@@ -1,0 +1,7 @@
+import {$,element,link} from '../../core/dom.js';
+export function catalogo(entries){
+ const root=$('public'); root.replaceChildren(element('h1','Conheça nossos docentes'),element('p','Explore os portais acadêmicos publicados.'));
+ const input=element('input','','form-control mb-4'); input.placeholder='Buscar nome, instituição, campus ou área'; input.setAttribute('aria-label',input.placeholder); root.append(input);
+ const grid=element('div','','row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3'); root.append(grid);
+ const draw=()=>{grid.replaceChildren(); const q=input.value.toLocaleLowerCase('pt-BR'); for(const {uid,portal} of entries){const p=portal.perfil; if(![p.nome,p.instituicao,p.campus,p.area].join(' ').toLocaleLowerCase('pt-BR').includes(q))continue; const col=element('div','','col'),card=element('article','','card p-4 h-100'); if(p.foto){const img=element('img','','catalog-photo rounded-circle mb-3'); const src=link(p.foto,'').href; if(src)img.src=src; img.alt='Foto de '+p.nome; card.append(img);} card.append(element('h2',p.nome,'h5'),element('p',[p.instituicao,p.campus].filter(Boolean).join(' • ')),element('p',p.area||'')); const a=link('docente.html?uid='+encodeURIComponent(uid),'Conhecer portal docente'); a.className='btn btn-primary mt-auto'; card.append(a);col.append(card);grid.append(col);} if(!grid.children.length)grid.append(element('p','Nenhum docente encontrado.'));}; input.oninput=draw;draw();
+}

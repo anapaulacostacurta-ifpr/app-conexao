@@ -122,8 +122,7 @@
     "campus": "Telêmaco Borba",
     "area": "Informática e Tecnologia",
     "bio": "Professora de Redes de Computadores e Programação. Ensino, pesquisa, extensão e inovação educacional.",
-    "foto": "assets/images/foto_anapaulacostacurta.png",
-    "email": "anapaula.costacurta@ifpr.edu.br"
+    "foto": "assets/images/foto_anapaulacostacurta.png"
   },
   "modulos": [
     "disciplinas",
